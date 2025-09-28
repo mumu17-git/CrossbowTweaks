@@ -1,0 +1,28 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "crossbow_tweaks"
+version = "${version}"
+displayName = "Crossbow Tweaks"
+authors = "mumu17"
+description = '''
+
+'''
+logoFile = "assets/crossbow_tweaks/icon.png"
+
+[[dependencies.crossbow_tweaks]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.crossbow_tweaks]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,)"
+ordering = "NONE"
+side = "BOTH"
